@@ -194,9 +194,9 @@ pull request activity: R packages in metrumresearchgroup</a>
 <li><a href="#totals" id="toc-totals">Totals</a></li>
 <li><a href="#pull-requests-by-author"
 id="toc-pull-requests-by-author">Pull requests by author</a></li>
-<li><a href="#pull-requests-opened-by-month"
-id="toc-pull-requests-opened-by-month">Pull requests opened by
-month</a></li>
+<li><a href="#merged-pull-requests-by-month-opened"
+id="toc-merged-pull-requests-by-month-opened">Merged pull requests by
+month opened</a></li>
 <li><a href="#pr-tables-by-repository"
 id="toc-pr-tables-by-repository">PR tables by repository</a></li>
 </ul></li>
@@ -205,22 +205,21 @@ id="toc-pr-tables-by-repository">PR tables by repository</a></li>
 <h1
 id="2026-pull-request-activity-r-packages-in-metrumresearchgroup">2026
 pull request activity: R packages in metrumresearchgroup</h1>
-<p>Pull requests from any author opened from January 1 to December 14,
-2026, in every <code>metrumresearchgroup</code> repository that is an R
-package (a <code>DESCRIPTION</code> file at the repository root). Dates
-are UTC. Repositories with no 2026 PRs are omitted from the tables.</p>
+<p>Merged pull requests from any author opened from January 1 to
+December 14, 2026, in every <code>metrumresearchgroup</code> repository
+that is an R package (a <code>DESCRIPTION</code> file at the repository
+root). Dates are UTC. Open and closed-without-merging PRs are excluded,
+and repositories with no merged 2026 PRs are omitted from the
+tables.</p>
 <h2 id="totals">Totals</h2>
-<p><strong>293 pull requests</strong> across 17 of the organization's 57
-R-package repositories: 236 merged, 18 open, 39 closed without merging.
-125 of them (43%) are by <code>kylebaron</code>.</p>
+<p><strong>236 merged pull requests</strong> across 17 of the
+organization's 57 R-package repositories. 97 of them (41%) are by
+<code>kylebaron</code>.</p>
 <table>
 <thead>
 <tr>
 <th>Repository</th>
-<th style="text-align: right;">Total</th>
-<th style="text-align: right;">Merged</th>
-<th style="text-align: right;">Open</th>
-<th style="text-align: right;">Closed</th>
+<th style="text-align: right;">Merged PRs</th>
 <th style="text-align: right;">By kylebaron</th>
 <th>Releases (release PR merged)</th>
 </tr>
@@ -229,118 +228,82 @@ R-package repositories: 236 merged, 18 open, 39 closed without merging.
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve">mrgsolve</a></td>
-<td style="text-align: right;">78</td>
 <td style="text-align: right;">57</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">69</td>
-<td>1.7.2, 1.8.0, 2.0.0, 2.0.1, 2.0.2, 2.1.0 (2.1.1 open, #1420)</td>
+<td style="text-align: right;">53</td>
+<td>1.7.2, 1.8.0, 2.0.0, 2.0.1, 2.0.2, 2.1.0</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review">review</a></td>
-<td style="text-align: right;">37</td>
 <td style="text-align: right;">31</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">5</td>
 <td style="text-align: right;">0</td>
 <td>3.13.0, 3.15.0, 3.16.0</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmtables">pmtables</a></td>
-<td style="text-align: right;">26</td>
 <td style="text-align: right;">24</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">17</td>
+<td style="text-align: right;">15</td>
 <td>0.10.0, 0.10.1, 0.11.0, 0.11.1, 0.11.2, 0.12.0, 0.13.0</td>
 </tr>
 <tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda">mrgda</a></td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">0</td>
-<td>0.14.0</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor">projcolor</a></td>
-<td style="text-align: right;">19</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">0</td>
-<td>0.2.0, 0.2.1, 0.2.4</td>
-</tr>
-<tr>
 <td><a href="https://github.com/metrumresearchgroup/bbr">bbr</a></td>
-<td style="text-align: right;">18</td>
 <td style="text-align: right;">16</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td>1.15.0, 1.16.0, 1.16.1, 1.16.2</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsim.ds">mrgsim.ds</a></td>
-<td style="text-align: right;">18</td>
 <td style="text-align: right;">16</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">8</td>
+<td style="text-align: right;">6</td>
 <td>0.1.0, 0.1.1, 0.2.0, 0.2.1</td>
 </tr>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/yspec">yspec</a></td>
-<td style="text-align: right;">13</td>
-<td style="text-align: right;">10</td>
+href="https://github.com/metrumresearchgroup/projcolor">projcolor</a></td>
+<td style="text-align: right;">16</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">11</td>
+<td>0.2.0, 0.2.1, 0.2.4</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda">mrgda</a></td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td>0.14.0</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/yspec">yspec</a></td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
 <td>0.8.0, 0.8.1, 0.9.0</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmplots">pmplots</a></td>
-<td style="text-align: right;">12</td>
 <td style="text-align: right;">9</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
 <td>0.6.0, 0.6.1</td>
 </tr>
 <tr>
 <td><a href="https://github.com/metrumresearchgroup/tera">tera</a></td>
-<td style="text-align: right;">11</td>
 <td style="text-align: right;">9</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td>0.2.0</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrggsave">mrggsave</a></td>
-<td style="text-align: right;">10</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">7</td>
+<td style="text-align: right;">4</td>
 <td>1.0.0</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgmisc">mrgmisc</a></td>
-<td style="text-align: right;">8</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">1</td>
 <td>0.4.0, 0.4.1</td>
 </tr>
@@ -348,9 +311,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc">mrgmisc</a></td>
 <td><a
 href="https://github.com/metrumresearchgroup/mpn.scorecard">mpn.scorecard</a></td>
 <td style="text-align: right;">5</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td>0.5.4, 0.5.5</td>
 </tr>
@@ -358,39 +318,27 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard">mpn.scorecard</a></t
 <td><a
 href="https://github.com/metrumresearchgroup/paquet">paquet</a></td>
 <td style="text-align: right;">5</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">4</td>
 <td>0.2.0</td>
 </tr>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/pmparams">pmparams</a></td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1</td>
-<td>0.3.3</td>
-</tr>
-<tr>
-<td><a
 href="https://github.com/metrumresearchgroup/bbr.bayes">bbr.bayes</a></td>
 <td style="text-align: right;">4</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td>0.4.0</td>
 </tr>
 <tr>
 <td><a
+href="https://github.com/metrumresearchgroup/pmparams">pmparams</a></td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td>0.3.3</td>
+</tr>
+<tr>
+<td><a
 href="https://github.com/metrumresearchgroup/nmrec">nmrec</a></td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
 <td>0.5.2</td>
 </tr>
@@ -403,179 +351,132 @@ release", so releases made without such a PR are not listed.</p>
 <thead>
 <tr>
 <th>Author</th>
-<th style="text-align: right;">PRs</th>
-<th style="text-align: right;">Merged</th>
+<th style="text-align: right;">Merged PRs</th>
 <th>Repositories</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a href="https://github.com/kylebaron">kylebaron</a></td>
-<td style="text-align: right;">125</td>
 <td style="text-align: right;">97</td>
-<td>mrgsolve (69), pmtables (17), yspec (11), mrgsim.ds (8), mrggsave
-(7), pmplots (7), paquet (4), mrgmisc (1), pmparams (1)</td>
+<td>mrgsolve (53), pmtables (15), yspec (9), mrgsim.ds (6), mrggsave
+(4), paquet (4), pmplots (4), mrgmisc (1), pmparams (1)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/kyleam">kyleam</a></td>
-<td style="text-align: right;">64</td>
 <td style="text-align: right;">63</td>
-<td>bbr (15), mrgsim.ds (10), pmtables (9), mpn.scorecard (5), pmplots
+<td>bbr (14), mrgsim.ds (10), pmtables (9), mpn.scorecard (5), pmplots
 (5), bbr.bayes (4), mrgmisc (4), mrggsave (3), mrgsolve (3), nmrec (2),
 review (2), paquet (1), pmparams (1)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/andersone1">andersone1</a></td>
-<td style="text-align: right;">61</td>
 <td style="text-align: right;">46</td>
-<td>review (29), mrgda (18), projcolor (9), tera (3), mrgmisc (1),
-pmparams (1)</td>
+<td>review (24), mrgda (12), projcolor (7), mrgmisc (1), pmparams (1),
+tera (1)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/michaelmcd18">michaelmcd18</a></td>
-<td style="text-align: right;">20</td>
 <td style="text-align: right;">16</td>
-<td>projcolor (10), review (6), mrgda (4)</td>
+<td>projcolor (9), review (5), mrgda (2)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/toddyoder-mrg">toddyoder-mrg</a></td>
-<td style="text-align: right;">9</td>
 <td style="text-align: right;">9</td>
 <td>tera (8), mrgmisc (1)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/barrettk">barrettk</a></td>
-<td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
-<td>bbr (2), pmparams (1)</td>
+<td>bbr (1), pmparams (1)</td>
 </tr>
 <tr>
 <td><a href="https://github.com/jeis4wpi">jeis4wpi</a></td>
-<td style="text-align: right;">2</td>
 <td style="text-align: right;">1</td>
-<td>bbr (1), mrgsolve (1)</td>
-</tr>
-<tr>
-<td><a href="https://github.com/DaikiKumakura">DaikiKumakura</a></td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">0</td>
-<td>mrgsolve</td>
-</tr>
-<tr>
-<td><a href="https://github.com/callistosp">callistosp</a></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td>mrgmisc</td>
-</tr>
-<tr>
-<td><a href="https://github.com/sn248">sn248</a></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td>mrgsolve</td>
-</tr>
-<tr>
-<td><a href="https://github.com/Koussaisalem">Koussaisalem</a></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td>mrgsolve</td>
+<td>bbr</td>
 </tr>
 <tr>
 <td><a href="https://github.com/MichaelChirico">MichaelChirico</a></td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1</td>
 <td>mrgsolve</td>
 </tr>
 <tr>
-<td><a href="https://github.com/VedantMadane">VedantMadane</a></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td>pmparams</td>
-</tr>
-<tr>
-<td><a href="https://github.com/OmarAshkar">OmarAshkar</a></td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">0</td>
-<td>yspec</td>
-</tr>
-<tr>
 <td><a href="https://github.com/timwaterhouse">timwaterhouse</a></td>
-<td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td>yspec</td>
 </tr>
 </tbody>
 </table>
-<h2 id="pull-requests-opened-by-month">Pull requests opened by
-month</h2>
+<h2 id="merged-pull-requests-by-month-opened">Merged pull requests by
+month opened</h2>
 <table>
 <thead>
 <tr>
 <th>Month</th>
-<th style="text-align: right;">PRs</th>
+<th style="text-align: right;">Merged PRs</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>January</td>
-<td style="text-align: right;">37</td>
+<td style="text-align: right;">32</td>
 </tr>
 <tr>
 <td>February</td>
-<td style="text-align: right;">13</td>
+<td style="text-align: right;">12</td>
 </tr>
 <tr>
 <td>March</td>
-<td style="text-align: right;">34</td>
-</tr>
-<tr>
-<td>April</td>
-<td style="text-align: right;">43</td>
-</tr>
-<tr>
-<td>May</td>
-<td style="text-align: right;">37</td>
-</tr>
-<tr>
-<td>June</td>
-<td style="text-align: right;">10</td>
-</tr>
-<tr>
-<td>July</td>
-<td style="text-align: right;">4</td>
-</tr>
-<tr>
-<td>August</td>
 <td style="text-align: right;">29</td>
 </tr>
 <tr>
+<td>April</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr>
+<td>May</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr>
+<td>June</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>July</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td>August</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr>
 <td>September</td>
-<td style="text-align: right;">33</td>
-</tr>
-<tr>
-<td>October</td>
-<td style="text-align: right;">21</td>
-</tr>
-<tr>
-<td>November</td>
 <td style="text-align: right;">23</td>
 </tr>
 <tr>
+<td>October</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>November</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr>
 <td>December (to the 14th)</td>
-<td style="text-align: right;">9</td>
+<td style="text-align: right;">4</td>
 </tr>
 </tbody>
 </table>
 <h2 id="pr-tables-by-repository">PR tables by repository</h2>
-<h3 id="metrumresearchgroupmrgsolve-78"><a
+<h3 id="metrumresearchgroupmrgsolve-57"><a
 href="https://github.com/metrumresearchgroup/mrgsolve">metrumresearchgroup/mrgsolve</a>
-(78)</h3>
+(57)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -585,31 +486,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve">metrumresearchgroup/mrgso
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1310">#1310</a></td>
 <td>2026-01-07</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Write code to file with newline separator</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1311">#1311</a></td>
-<td>2026-01-07</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>Feature count</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1312">#1312</a></td>
-<td>2026-01-07</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Send info to model about when subject / problem is over</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1313">#1313</a></td>
 <td>2026-01-12</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Add individual record counter</td>
 </tr>
 <tr>
@@ -617,7 +500,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1313">#1313</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1314">#1314</a></td>
 <td>2026-01-14</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/1.7.2</td>
 </tr>
 <tr>
@@ -625,23 +507,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1314">#1314</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1316">#1316</a></td>
 <td>2026-01-20</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Minor refactor of mat2df</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1317">#1317</a></td>
-<td>2026-01-20</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Arrow-backed simulation output</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1320">#1320</a></td>
 <td>2026-01-28</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix typo in warning message</td>
 </tr>
 <tr>
@@ -649,7 +521,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1320">#1320</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1323">#1323</a></td>
 <td>2026-02-11</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>0nly update row counters on output records</td>
 </tr>
 <tr>
@@ -657,7 +528,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1323">#1323</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1327">#1327</a></td>
 <td>2026-02-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Macros to determine the last record for an individual or a
 simulation</td>
 </tr>
@@ -666,7 +536,6 @@ simulation</td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1329">#1329</a></td>
 <td>2026-02-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Initialize Self to null pointer to use with std::make_shared</td>
 </tr>
 <tr>
@@ -674,7 +543,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1329">#1329</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1332">#1332</a></td>
 <td>2026-02-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Refactor/model definitions</td>
 </tr>
 <tr>
@@ -682,7 +550,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1332">#1332</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1333">#1333</a></td>
 <td>2026-03-02</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Depend on R &gt;= 4.1</td>
 </tr>
 <tr>
@@ -690,7 +557,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1333">#1333</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1335">#1335</a></td>
 <td>2026-03-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix/integer sign compare</td>
 </tr>
 <tr>
@@ -698,7 +564,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1335">#1335</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1336">#1336</a></td>
 <td>2026-03-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix call to custom_rtol or custom_atol with no inputs</td>
 </tr>
 <tr>
@@ -706,7 +571,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1336">#1336</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1337">#1337</a></td>
 <td>2026-03-10</td>
 <td>MichaelChirico</td>
-<td>Merged</td>
 <td>Fix S3 registration of all.equal</td>
 </tr>
 <tr>
@@ -714,7 +578,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1337">#1337</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1338">#1338</a></td>
 <td>2026-03-11</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/1.8.0</td>
 </tr>
 <tr>
@@ -722,7 +585,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1338">#1338</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1340">#1340</a></td>
 <td>2026-03-12</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Several PRs in a row</td>
 </tr>
 <tr>
@@ -730,7 +592,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1340">#1340</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1341">#1341</a></td>
 <td>2026-03-12</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Advance/tfrom tto</td>
 </tr>
 <tr>
@@ -738,7 +599,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1341">#1341</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1342">#1342</a></td>
 <td>2026-03-12</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>inplace_merge rather than sort</td>
 </tr>
 <tr>
@@ -746,23 +606,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1342">#1342</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1343">#1343</a></td>
 <td>2026-03-12</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Refactor / optimize record insert and sorting</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1344">#1344</a></td>
-<td>2026-03-13</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Advan 11 and 12</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1345">#1345</a></td>
 <td>2026-03-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Implement 3-compartment, closed-form model (ADVANs 11 and 12)</td>
 </tr>
 <tr>
@@ -770,23 +620,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1345">#1345</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1346">#1346</a></td>
 <td>2026-03-16</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Use double not size_t</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1348">#1348</a></td>
-<td>2026-03-18</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>See what it looks like to call out to blas</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1349">#1349</a></td>
 <td>2026-03-21</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Update plot method, including argument to fix y-axis across
 scales</td>
 </tr>
@@ -795,7 +635,6 @@ scales</td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1351">#1351</a></td>
 <td>2026-03-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Handle row counter when only idata is passed</td>
 </tr>
 <tr>
@@ -803,7 +642,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1351">#1351</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1352">#1352</a></td>
 <td>2026-03-25</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Deprecate summarise.each</td>
 </tr>
 <tr>
@@ -811,7 +649,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1352">#1352</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1353">#1353</a></td>
 <td>2026-03-26</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Add assign; refactor mrgx documentation and tests</td>
 </tr>
 <tr>
@@ -819,31 +656,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1353">#1353</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1355">#1355</a></td>
 <td>2026-03-26</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Tweak env_get to provide access to objects in envir</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1357">#1357</a></td>
-<td>2026-03-27</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Pass flag when step accepted</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1358">#1358</a></td>
-<td>2026-03-28</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Convert ** to pow</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1359">#1359</a></td>
 <td>2026-03-29</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Expands dsl-preprocess.cpp</td>
 </tr>
 <tr>
@@ -851,7 +670,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1359">#1359</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1360">#1360</a></td>
 <td>2026-03-30</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Preprocessing C++ code</td>
 </tr>
 <tr>
@@ -859,7 +677,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1360">#1360</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1361">#1361</a></td>
 <td>2026-04-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Consistent pk parameters</td>
 </tr>
 <tr>
@@ -867,31 +684,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1361">#1361</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1362">#1362</a></td>
 <td>2026-04-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Gh 1360 update</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1364">#1364</a></td>
-<td>2026-04-10</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Add to dsl-preprocess to strip block comments</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1365">#1365</a></td>
-<td>2026-04-12</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Rstudio addin for converting code</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1366">#1366</a></td>
 <td>2026-04-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Rstudio addin to preprocess code</td>
 </tr>
 <tr>
@@ -899,7 +698,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1366">#1366</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1367">#1367</a></td>
 <td>2026-04-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>ERR is an alias for EPS when using nm-vars</td>
 </tr>
 <tr>
@@ -907,7 +705,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1367">#1367</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1368">#1368</a></td>
 <td>2026-04-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>root now defaults to cppfile for NMXML and NMEXT</td>
 </tr>
 <tr>
@@ -915,7 +712,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1368">#1368</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1369">#1369</a></td>
 <td>2026-04-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Remove commented coded marked with TODO; remove
 previously-deprecated stuff</td>
 </tr>
@@ -924,7 +720,6 @@ previously-deprecated stuff</td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1371">#1371</a></td>
 <td>2026-04-15</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>group_by.mrgsims: drop now unneeded dplyr version check</td>
 </tr>
 <tr>
@@ -932,7 +727,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1371">#1371</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1372">#1372</a></td>
 <td>2026-04-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>fix select warnings</td>
 </tr>
 <tr>
@@ -940,7 +734,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1372">#1372</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1373">#1373</a></td>
 <td>2026-04-17</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Remove n argument to simeta and simeps</td>
 </tr>
 <tr>
@@ -948,7 +741,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1373">#1373</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1374">#1374</a></td>
 <td>2026-04-17</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Remove data processing and checking features from data_set and
 idata_set</td>
 </tr>
@@ -957,7 +749,6 @@ idata_set</td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1377">#1377</a></td>
 <td>2026-04-19</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>don't check dot anymore</td>
 </tr>
 <tr>
@@ -965,7 +756,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1377">#1377</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1378">#1378</a></td>
 <td>2026-04-21</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Consolidate pow conversion to after all the other conversions</td>
 </tr>
 <tr>
@@ -973,7 +763,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1378">#1378</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1380">#1380</a></td>
 <td>2026-04-21</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/2.0.0</td>
 </tr>
 <tr>
@@ -981,23 +770,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1380">#1380</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1381">#1381</a></td>
 <td>2026-04-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix/mread pow convert</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1382">#1382</a></td>
-<td>2026-05-02</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Update template mrgsolve file with select NONMEM blocks</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1383">#1383</a></td>
 <td>2026-05-16</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Rcpp helper to set names in place</td>
 </tr>
 <tr>
@@ -1005,7 +784,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1383">#1383</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1385">#1385</a></td>
 <td>2026-05-17</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>dsl-preprocess.cpp: fix compilation error under C++20</td>
 </tr>
 <tr>
@@ -1013,7 +791,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1385">#1385</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1387">#1387</a></td>
 <td>2026-05-18</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>defer mat2df until return from DEVTRAN</td>
 </tr>
 <tr>
@@ -1021,23 +798,13 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1387">#1387</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1388">#1388</a></td>
 <td>2026-05-18</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Clear an individual's records when moving to i+1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1389">#1389</a></td>
-<td>2026-05-19</td>
-<td>Koussaisalem</td>
-<td>Closed, not merged</td>
-<td>Add complete_tran() for NMTRAN data item defaults</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1391">#1391</a></td>
 <td>2026-05-19</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 2.0.1</td>
 </tr>
 <tr>
@@ -1045,7 +812,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1391">#1391</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1397">#1397</a></td>
 <td>2026-06-10</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix bug where system didn't reset on EVID 4 with a lag time</td>
 </tr>
 <tr>
@@ -1053,7 +819,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1397">#1397</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1399">#1399</a></td>
 <td>2026-06-21</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Adjust parameter update for doses under locf</td>
 </tr>
 <tr>
@@ -1061,55 +826,20 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1399">#1399</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1401">#1401</a></td>
 <td>2026-06-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 2.0.2</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1403">#1403</a></td>
-<td>2026-08-07</td>
-<td>sn248</td>
-<td>Open</td>
-<td>Feat/cvode jacobian from sundialr</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1404">#1404</a></td>
-<td>2026-09-17</td>
-<td>jeis4wpi</td>
-<td>Closed, not merged</td>
-<td>docs: fix typos and trim whitespace</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1405">#1405</a></td>
-<td>2026-10-03</td>
-<td>DaikiKumakura</td>
-<td>Open</td>
-<td>fix: identify conflicting mixed-case NMTRAN column names</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1406">#1406</a></td>
 <td>2026-10-31</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>paramset</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1407">#1407</a></td>
-<td>2026-11-12</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>List version of model object</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1408">#1408</a></td>
 <td>2026-11-14</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Control model environment (mod@envir)</td>
 </tr>
 <tr>
@@ -1117,7 +847,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1408">#1408</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1409">#1409</a></td>
 <td>2026-11-16</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Hash a model object</td>
 </tr>
 <tr>
@@ -1125,39 +854,20 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1409">#1409</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1410">#1410</a></td>
 <td>2026-11-17</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/2.1.0</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1411">#1411</a></td>
-<td>2026-11-18</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Quiet tests</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1412">#1412</a></td>
 <td>2026-11-18</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Evaluate $ENV code in tryCatch() instead of try()</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1414">#1414</a></td>
-<td>2026-11-30</td>
-<td>DaikiKumakura</td>
-<td>Open</td>
-<td>Identify compartments in mread capture error messages</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1415">#1415</a></td>
 <td>2026-12-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Initialize members when calling touch_funs</td>
 </tr>
 <tr>
@@ -1165,7 +875,6 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1415">#1415</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1416">#1416</a></td>
 <td>2026-12-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ci: pin S7 for R 4.1.3 job</td>
 </tr>
 <tr>
@@ -1173,53 +882,19 @@ href="https://github.com/metrumresearchgroup/mrgsolve/pull/1416">#1416</a></td>
 href="https://github.com/metrumresearchgroup/mrgsolve/pull/1417">#1417</a></td>
 <td>2026-12-05</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Last rec time</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1418">#1418</a></td>
-<td>2026-12-05</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>ODE system assessment</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1419">#1419</a></td>
-<td>2026-12-08</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>mrgsolve/0.9.1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1420">#1420</a></td>
-<td>2026-12-08</td>
-<td>kylebaron</td>
-<td>Draft</td>
-<td>mrgsolve 2.1.1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsolve/pull/1421">#1421</a></td>
-<td>2026-12-12</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>Fix locf FDRA imlementation</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupreview-37"><a
+<h3 id="metrumresearchgroupreview-31"><a
 href="https://github.com/metrumresearchgroup/review">metrumresearchgroup/review</a>
-(37)</h3>
+(31)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -1229,7 +904,6 @@ href="https://github.com/metrumresearchgroup/review">metrumresearchgroup/review<
 href="https://github.com/metrumresearchgroup/review/pull/187">#187</a></td>
 <td>2026-01-21</td>
 <td>michaelmcd18</td>
-<td>Merged</td>
 <td>Figure dashboard</td>
 </tr>
 <tr>
@@ -1237,7 +911,6 @@ href="https://github.com/metrumresearchgroup/review/pull/187">#187</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/188">#188</a></td>
 <td>2026-01-22</td>
 <td>michaelmcd18</td>
-<td>Merged</td>
 <td>Update diffQCed error message</td>
 </tr>
 <tr>
@@ -1245,7 +918,6 @@ href="https://github.com/metrumresearchgroup/review/pull/188">#188</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/189">#189</a></td>
 <td>2026-01-29</td>
 <td>michaelmcd18</td>
-<td>Merged</td>
 <td>Update logSummary documentation</td>
 </tr>
 <tr>
@@ -1253,7 +925,6 @@ href="https://github.com/metrumresearchgroup/review/pull/189">#189</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/190">#190</a></td>
 <td>2026-02-05</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>fileSummary support directory inputs</td>
 </tr>
 <tr>
@@ -1261,7 +932,6 @@ href="https://github.com/metrumresearchgroup/review/pull/190">#190</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/191">#191</a></td>
 <td>2026-02-11</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>change the dashboard banner to blue when there are no diffs</td>
 </tr>
 <tr>
@@ -1269,7 +939,6 @@ href="https://github.com/metrumresearchgroup/review/pull/191">#191</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/192">#192</a></td>
 <td>2026-02-17</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>prepare 3.13.0</td>
 </tr>
 <tr>
@@ -1277,7 +946,6 @@ href="https://github.com/metrumresearchgroup/review/pull/192">#192</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/194">#194</a></td>
 <td>2026-04-03</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Refresh shared dashboard timeline cards with compact
 revision-history UI</td>
 </tr>
@@ -1286,23 +954,13 @@ revision-history UI</td>
 href="https://github.com/metrumresearchgroup/review/pull/195">#195</a></td>
 <td>2026-04-03</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Prevent QC reports from inheriting pmtables source-code notes</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/197">#197</a></td>
-<td>2026-04-16</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Add quick diff actions to diffDashboard</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/198">#198</a></td>
 <td>2026-04-20</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>prep for release</td>
 </tr>
 <tr>
@@ -1310,23 +968,13 @@ href="https://github.com/metrumresearchgroup/review/pull/198">#198</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/199">#199</a></td>
 <td>2026-04-20</td>
 <td>michaelmcd18</td>
-<td>Merged</td>
 <td>Add directory summary feature to fileSummary</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/201">#201</a></td>
-<td>2026-06-25</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Add PNG source extraction to getTFs</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/202">#202</a></td>
 <td>2026-06-26</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Add getFigurePathsFromTex and getTablePathsFromTex</td>
 </tr>
 <tr>
@@ -1334,7 +982,6 @@ href="https://github.com/metrumresearchgroup/review/pull/202">#202</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/203">#203</a></td>
 <td>2026-06-26</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Improve revision selection UX in diffDashboard</td>
 </tr>
 <tr>
@@ -1342,7 +989,6 @@ href="https://github.com/metrumresearchgroup/review/pull/203">#203</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/207">#207</a></td>
 <td>2026-08-17</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Add logRename helper</td>
 </tr>
 <tr>
@@ -1350,7 +996,6 @@ href="https://github.com/metrumresearchgroup/review/pull/207">#207</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/209">#209</a></td>
 <td>2026-08-19</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Avoid shell when calling commands</td>
 </tr>
 <tr>
@@ -1358,7 +1003,6 @@ href="https://github.com/metrumresearchgroup/review/pull/209">#209</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/210">#210</a></td>
 <td>2026-08-19</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Release 3.15.0</td>
 </tr>
 <tr>
@@ -1366,23 +1010,13 @@ href="https://github.com/metrumresearchgroup/review/pull/210">#210</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/211">#211</a></td>
 <td>2026-08-21</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Fix/positron diff dashboard styling</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/212">#212</a></td>
-<td>2026-08-25</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Add the SVN dashboard</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/214">#214</a></td>
 <td>2026-09-17</td>
 <td>michaelmcd18</td>
-<td>Merged</td>
 <td>Fix tex paths when macros are used in reports</td>
 </tr>
 <tr>
@@ -1390,7 +1024,6 @@ href="https://github.com/metrumresearchgroup/review/pull/214">#214</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/215">#215</a></td>
 <td>2026-09-23</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>revision: demote error to warning to restore previous behavior</td>
 </tr>
 <tr>
@@ -1398,7 +1031,6 @@ href="https://github.com/metrumresearchgroup/review/pull/215">#215</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/218">#218</a></td>
 <td>2026-10-14</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>fix printing review logs with missing values</td>
 </tr>
 <tr>
@@ -1406,7 +1038,6 @@ href="https://github.com/metrumresearchgroup/review/pull/218">#218</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/219">#219</a></td>
 <td>2026-10-15</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>keep file details when revision information is missing</td>
 </tr>
 <tr>
@@ -1414,7 +1045,6 @@ href="https://github.com/metrumresearchgroup/review/pull/219">#219</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/220">#220</a></td>
 <td>2026-10-16</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>allow choosing how many days to include in qc summaries</td>
 </tr>
 <tr>
@@ -1422,7 +1052,6 @@ href="https://github.com/metrumresearchgroup/review/pull/220">#220</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/221">#221</a></td>
 <td>2026-10-16</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>show unknown qc status when revisions are missing</td>
 </tr>
 <tr>
@@ -1430,23 +1059,13 @@ href="https://github.com/metrumresearchgroup/review/pull/221">#221</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/222">#222</a></td>
 <td>2026-10-16</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>fix timezone differences in the file summary test</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/223">#223</a></td>
-<td>2026-10-19</td>
-<td>michaelmcd18</td>
-<td>Draft</td>
-<td>Group of functions that could replace confluence communications</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/225">#225</a></td>
 <td>2026-11-03</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Record QC requester in the log with legacy log support</td>
 </tr>
 <tr>
@@ -1454,39 +1073,20 @@ href="https://github.com/metrumresearchgroup/review/pull/225">#225</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/226">#226</a></td>
 <td>2026-11-03</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Require assignment before accepting files</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/227">#227</a></td>
-<td>2026-11-03</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Allow reassignment to reopen QC</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/228">#228</a></td>
 <td>2026-11-04</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Find figure and table assets with one LaTeX-backed function</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/review/pull/230">#230</a></td>
-<td>2026-11-09</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Fix relative QC log paths through symbolic links</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/review/pull/231">#231</a></td>
 <td>2026-11-09</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Add diffLocal for local edits against the checked-out SVN
 revision</td>
 </tr>
@@ -1495,7 +1095,6 @@ revision</td>
 href="https://github.com/metrumresearchgroup/review/pull/232">#232</a></td>
 <td>2026-11-09</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Update development NEWS and bump version to 3.15.0.9003</td>
 </tr>
 <tr>
@@ -1503,7 +1102,6 @@ href="https://github.com/metrumresearchgroup/review/pull/232">#232</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/233">#233</a></td>
 <td>2026-11-09</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Fix missing external table assets after inline tables</td>
 </tr>
 <tr>
@@ -1511,7 +1109,6 @@ href="https://github.com/metrumresearchgroup/review/pull/233">#233</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/234">#234</a></td>
 <td>2026-11-17</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Always record the system user as QC requester</td>
 </tr>
 <tr>
@@ -1519,21 +1116,19 @@ href="https://github.com/metrumresearchgroup/review/pull/234">#234</a></td>
 href="https://github.com/metrumresearchgroup/review/pull/235">#235</a></td>
 <td>2026-11-18</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Release 3.16.0</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgrouppmtables-26"><a
+<h3 id="metrumresearchgrouppmtables-24"><a
 href="https://github.com/metrumresearchgroup/pmtables">metrumresearchgroup/pmtables</a>
-(26)</h3>
+(24)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -1543,7 +1138,6 @@ href="https://github.com/metrumresearchgroup/pmtables">metrumresearchgroup/pmtab
 href="https://github.com/metrumresearchgroup/pmtables/pull/367">#367</a></td>
 <td>2026-01-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Sanitize brackets in tables</td>
 </tr>
 <tr>
@@ -1551,7 +1145,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/367">#367</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/368">#368</a></td>
 <td>2026-01-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Minor tweak to Rd documentation - link to summarize_cat_chunk</td>
 </tr>
 <tr>
@@ -1559,7 +1152,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/368">#368</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/369">#369</a></td>
 <td>2026-01-15</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ci: use date-pinned RSPM for R &lt;4.2 jobs</td>
 </tr>
 <tr>
@@ -1567,7 +1159,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/369">#369</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/370">#370</a></td>
 <td>2026-01-15</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Update glossary parsing to handle acronym options with braces</td>
 </tr>
 <tr>
@@ -1575,7 +1166,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/370">#370</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/371">#371</a></td>
 <td>2026-01-16</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.10.0</td>
 </tr>
 <tr>
@@ -1583,7 +1173,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/371">#371</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/373">#373</a></td>
 <td>2026-01-21</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Address missing values in the by column under pt_data_inventory</td>
 </tr>
 <tr>
@@ -1591,7 +1180,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/373">#373</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/374">#374</a></td>
 <td>2026-01-22</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.10.1</td>
 </tr>
 <tr>
@@ -1599,7 +1187,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/374">#374</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/375">#375</a></td>
 <td>2026-02-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Ungroup incoming data in pt_cont_wide and pt_cont_long</td>
 </tr>
 <tr>
@@ -1607,7 +1194,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/375">#375</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/378">#378</a></td>
 <td>2026-03-05</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Refactor sig - big.mark and default maxex</td>
 </tr>
 <tr>
@@ -1615,7 +1201,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/378">#378</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/380">#380</a></td>
 <td>2026-05-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>support overriding ID column via mrg.id_col option</td>
 </tr>
 <tr>
@@ -1623,7 +1208,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/380">#380</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/381">#381</a></td>
 <td>2026-05-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Document global options</td>
 </tr>
 <tr>
@@ -1631,7 +1215,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/381">#381</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/382">#382</a></td>
 <td>2026-05-19</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.11.0</td>
 </tr>
 <tr>
@@ -1639,7 +1222,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/382">#382</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/383">#383</a></td>
 <td>2026-05-22</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>sig: restore handling of NA values</td>
 </tr>
 <tr>
@@ -1647,7 +1229,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/383">#383</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/384">#384</a></td>
 <td>2026-05-22</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 0.11.1</td>
 </tr>
 <tr>
@@ -1655,7 +1236,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/384">#384</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/389">#389</a></td>
 <td>2026-08-07</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Remove extra hlines in longtable</td>
 </tr>
 <tr>
@@ -1663,7 +1243,6 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/389">#389</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/390">#390</a></td>
 <td>2026-08-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.11.2</td>
 </tr>
 <tr>
@@ -1671,23 +1250,13 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/390">#390</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/391">#391</a></td>
 <td>2026-09-01</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Fix longtable hline to work with single- or multi-page outputs</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmtables/pull/392">#392</a></td>
-<td>2026-09-01</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Use latexmk to preview</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmtables/pull/393">#393</a></td>
 <td>2026-09-10</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>use latexmk to automate multiple builds</td>
 </tr>
 <tr>
@@ -1695,23 +1264,13 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/393">#393</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/394">#394</a></td>
 <td>2026-09-10</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.12.0</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmtables/pull/395">#395</a></td>
-<td>2026-09-11</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Reproducible date in latexmk-generated pdf</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmtables/pull/397">#397</a></td>
 <td>2026-09-29</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>st2article, st2doc: don't show PDF by default if
 non-interactive</td>
 </tr>
@@ -1720,7 +1279,6 @@ non-interactive</td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/399">#399</a></td>
 <td>2026-10-11</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>st2article: fix error checking and discard standard error by
 default</td>
 </tr>
@@ -1729,7 +1287,6 @@ default</td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/401">#401</a></td>
 <td>2026-10-29</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>st2article: fix recent regression in handling of non-default
 output_dir</td>
 </tr>
@@ -1738,7 +1295,6 @@ output_dir</td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/402">#402</a></td>
 <td>2026-10-29</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>support bit-for-bit identical PDF output</td>
 </tr>
 <tr>
@@ -1746,383 +1302,19 @@ href="https://github.com/metrumresearchgroup/pmtables/pull/402">#402</a></td>
 href="https://github.com/metrumresearchgroup/pmtables/pull/403">#403</a></td>
 <td>2026-11-17</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>prepare 0.13.0 release</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupmrgda-22"><a
-href="https://github.com/metrumresearchgroup/mrgda">metrumresearchgroup/mrgda</a>
-(22)</h3>
-<table>
-<thead>
-<tr>
-<th>PR</th>
-<th>Opened</th>
-<th>Author</th>
-<th>Status</th>
-<th>Title</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/249">#249</a></td>
-<td>2026-01-03</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>refactor: remove auto-detection of file types in read_src_dir()</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/250">#250</a></td>
-<td>2026-01-21</td>
-<td>michaelmcd18</td>
-<td>Closed, not merged</td>
-<td>Cleanup package</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/251">#251</a></td>
-<td>2026-01-22</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Update query src list</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/252">#252</a></td>
-<td>2026-01-23</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>feat: Add tools for summarizing and comparing source lists
-(src_list_summary, compare_src_lists)</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/253">#253</a></td>
-<td>2026-02-02</td>
-<td>michaelmcd18</td>
-<td>Closed, not merged</td>
-<td>Add data visualizer function</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/254">#254</a></td>
-<td>2026-02-11</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>remove a lot of the meta data from write derived</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/255">#255</a></td>
-<td>2026-02-13</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>smart regeneration of xpt/define docs and human-readable diff
-summaries</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/256">#256</a></td>
-<td>2026-02-25</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>rename explain to annotate_da</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/258">#258</a></td>
-<td>2026-03-26</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>read src dir checks</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/259">#259</a></td>
-<td>2026-04-02</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>release/0.14.0</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/262">#262</a></td>
-<td>2026-04-24</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>example project</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/263">#263</a></td>
-<td>2026-05-07</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Add annotate_da markdown output helper</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/264">#264</a></td>
-<td>2026-05-18</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>dummy protocol for dummy sdtm data</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/265">#265</a></td>
-<td>2026-05-18</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Remove clinical trial protocol Rmd</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/266">#266</a></td>
-<td>2026-05-18</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>more dummy domains</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/267">#267</a></td>
-<td>2026-05-19</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Add derived_to_here function</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/268">#268</a></td>
-<td>2026-05-19</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>create error data</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/269">#269</a></td>
-<td>2026-05-27</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>resolve nonmem roles</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/270">#270</a></td>
-<td>2026-05-28</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Derive missing NONMEM TAD and OCC</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/271">#271</a></td>
-<td>2026-07-22</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Add compact source inventory helper</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/272">#272</a></td>
-<td>2026-07-22</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Add derived data structure assertions</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgda/pull/273">#273</a></td>
-<td>2026-07-30</td>
-<td>andersone1</td>
-<td>Open</td>
-<td>Add dataset validation function for NONMEM</td>
-</tr>
-</tbody>
-</table>
-<h3 id="metrumresearchgroupprojcolor-19"><a
-href="https://github.com/metrumresearchgroup/projcolor">metrumresearchgroup/projcolor</a>
-(19)</h3>
-<table>
-<thead>
-<tr>
-<th>PR</th>
-<th>Opened</th>
-<th>Author</th>
-<th>Status</th>
-<th>Title</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/19">#19</a></td>
-<td>2026-01-29</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Update palette selection page</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/20">#20</a></td>
-<td>2026-01-30</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>0.2.0 release</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/23">#23</a></td>
-<td>2026-03-12</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Add argument to variable_colors() for ggusrvplot objects</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/24">#24</a></td>
-<td>2026-03-12</td>
-<td>michaelmcd18</td>
-<td>Closed, not merged</td>
-<td>Improve palette selection</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/25">#25</a></td>
-<td>2026-03-12</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Improve clarity with selected colors</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/26">#26</a></td>
-<td>2026-03-13</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Release 0.2.1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/27">#27</a></td>
-<td>2026-04-03</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Make spec combination order-insensitive for shared decodes</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/28">#28</a></td>
-<td>2026-04-15</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>version</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/29">#29</a></td>
-<td>2026-04-21</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Add reference-variable guidance to the Variable Editor</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/34">#34</a></td>
-<td>2026-08-17</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Preserve color mappings when saving subset specs</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/35">#35</a></td>
-<td>2026-08-17</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Add project scales for survival plots and risk tables</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/36">#36</a></td>
-<td>2026-08-18</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Prepare release 0.2.4</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/37">#37</a></td>
-<td>2026-08-18</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>Stabilize color app palette test</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/40">#40</a></td>
-<td>2026-09-21</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>Fix #38: Save colors only for the chosen variables</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/41">#41</a></td>
-<td>2026-09-22</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Update rules for loading color map</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/42">#42</a></td>
-<td>2026-09-23</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Allow make_factor TRUE variables to get assigned colors</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/43">#43</a></td>
-<td>2026-09-24</td>
-<td>andersone1</td>
-<td>Closed, not merged</td>
-<td>use green and purple for two color paul tol palettes</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/44">#44</a></td>
-<td>2026-09-28</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Increase package test coverage</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/projcolor/pull/48">#48</a></td>
-<td>2026-10-08</td>
-<td>michaelmcd18</td>
-<td>Merged</td>
-<td>Add spec changes tab</td>
-</tr>
-</tbody>
-</table>
-<h3 id="metrumresearchgroupbbr-18"><a
+<h3 id="metrumresearchgroupbbr-16"><a
 href="https://github.com/metrumresearchgroup/bbr">metrumresearchgroup/bbr</a>
-(18)</h3>
+(16)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -2132,7 +1324,6 @@ href="https://github.com/metrumresearchgroup/bbr">metrumresearchgroup/bbr</a>
 href="https://github.com/metrumresearchgroup/bbr/pull/759">#759</a></td>
 <td>2026-02-24</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>update for compatibility with readr 2.2.0</td>
 </tr>
 <tr>
@@ -2140,7 +1331,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/759">#759</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/761">#761</a></td>
 <td>2026-03-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>copy_model_from: update model ID by default</td>
 </tr>
 <tr>
@@ -2148,7 +1338,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/761">#761</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/762">#762</a></td>
 <td>2026-03-12</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 1.15.0 release</td>
 </tr>
 <tr>
@@ -2156,7 +1345,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/762">#762</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/763">#763</a></td>
 <td>2026-05-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Documentation upkeep</td>
 </tr>
 <tr>
@@ -2164,7 +1352,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/763">#763</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/764">#764</a></td>
 <td>2026-05-05</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Support overriding column names for NUM and ID</td>
 </tr>
 <tr>
@@ -2172,7 +1359,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/764">#764</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/765">#765</a></td>
 <td>2026-05-12</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>options: don't set mrg.id_col and mrg.num_col</td>
 </tr>
 <tr>
@@ -2180,7 +1366,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/765">#765</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/766">#766</a></td>
 <td>2026-05-19</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 1.16.0 release</td>
 </tr>
 <tr>
@@ -2188,7 +1373,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/766">#766</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/767">#767</a></td>
 <td>2026-05-22</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>submit model: <code>.mode</code> guard updates</td>
 </tr>
 <tr>
@@ -2196,7 +1380,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/767">#767</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/768">#768</a></td>
 <td>2026-05-26</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 1.16.1 release</td>
 </tr>
 <tr>
@@ -2204,7 +1387,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/768">#768</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/772">#772</a></td>
 <td>2026-06-24</td>
 <td>barrettk</td>
-<td>Merged</td>
 <td>Fix: bootstrap models now inherit bbi_args from bootstrap run</td>
 </tr>
 <tr>
@@ -2212,7 +1394,6 @@ href="https://github.com/metrumresearchgroup/bbr/pull/772">#772</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/777">#777</a></td>
 <td>2026-08-11</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>translate_nm_operator: tighten ops matching to avoid false
 positives</td>
 </tr>
@@ -2221,7 +1402,6 @@ positives</td>
 href="https://github.com/metrumresearchgroup/bbr/pull/778">#778</a></td>
 <td>2026-08-17</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 1.16.2 release</td>
 </tr>
 <tr>
@@ -2229,23 +1409,13 @@ href="https://github.com/metrumresearchgroup/bbr/pull/778">#778</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/779">#779</a></td>
 <td>2026-09-17</td>
 <td>jeis4wpi</td>
-<td>Merged</td>
 <td>docs: fix typos and trim some whitespace</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/bbr/pull/781">#781</a></td>
-<td>2026-10-07</td>
-<td>kyleam</td>
-<td>Open</td>
-<td>fix handling of summary under no_ext_file=TRUE</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/bbr/pull/782">#782</a></td>
 <td>2026-10-20</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>increase minimum bbi version to 3.3.0</td>
 </tr>
 <tr>
@@ -2253,38 +1423,27 @@ href="https://github.com/metrumresearchgroup/bbr/pull/782">#782</a></td>
 href="https://github.com/metrumresearchgroup/bbr/pull/783">#783</a></td>
 <td>2026-10-20</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>add bbi_exec_json wrapper to improve handling of bbi's JSON
 output</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/bbr/pull/784">#784</a></td>
-<td>2026-10-21</td>
-<td>barrettk</td>
-<td>Open</td>
-<td>Add filtering to summarize_bootstrap_run</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/bbr/pull/786">#786</a></td>
 <td>2026-11-05</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>BBI_ARGS: remove save_config entry</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupmrgsimds-18"><a
+<h3 id="metrumresearchgroupmrgsimds-16"><a
 href="https://github.com/metrumresearchgroup/mrgsim.ds">metrumresearchgroup/mrgsim.ds</a>
-(18)</h3>
+(16)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -2294,7 +1453,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds">metrumresearchgroup/mrgs
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/1">#1</a></td>
 <td>2026-08-13</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Miscellaneous release prep</td>
 </tr>
 <tr>
@@ -2302,7 +1460,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/1">#1</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/2">#2</a></td>
 <td>2026-08-13</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>verbs: fix wt docs/handling and simplify</td>
 </tr>
 <tr>
@@ -2310,7 +1467,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/2">#2</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/3">#3</a></td>
 <td>2026-08-13</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Update authors</td>
 </tr>
 <tr>
@@ -2318,7 +1474,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/3">#3</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/4">#4</a></td>
 <td>2026-08-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Method updates</td>
 </tr>
 <tr>
@@ -2326,7 +1481,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/4">#4</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/5">#5</a></td>
 <td>2026-08-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Miscellaneous cleanup</td>
 </tr>
 <tr>
@@ -2334,7 +1488,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/5">#5</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/6">#6</a></td>
 <td>2026-08-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Miscellaneous cleanup</td>
 </tr>
 <tr>
@@ -2342,7 +1495,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/6">#6</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/7">#7</a></td>
 <td>2026-08-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Drop trash can and file name hashing</td>
 </tr>
 <tr>
@@ -2350,7 +1502,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/7">#7</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/8">#8</a></td>
 <td>2026-08-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.1.0</td>
 </tr>
 <tr>
@@ -2358,7 +1509,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/8">#8</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/10">#10</a></td>
 <td>2026-08-26</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>clean_up_ds: remove associated entries from addresses map</td>
 </tr>
 <tr>
@@ -2366,7 +1516,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/10">#10</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/11">#11</a></td>
 <td>2026-08-26</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>DESCRIPTION: fix package description pasto</td>
 </tr>
 <tr>
@@ -2374,7 +1523,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/11">#11</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/13">#13</a></td>
 <td>2026-08-28</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Remove r-univ links from readme and rebuild</td>
 </tr>
 <tr>
@@ -2382,24 +1530,13 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/13">#13</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/14">#14</a></td>
 <td>2026-09-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.1.1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/16">#16</a></td>
-<td>2026-10-03</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Generalize default save directory to allow user-specificed
-location</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/18">#18</a></td>
 <td>2026-10-09</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Support creating temp directory outside of R's tempdir</td>
 </tr>
 <tr>
@@ -2407,7 +1544,6 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/18">#18</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/19">#19</a></td>
 <td>2026-10-21</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>prepare 0.2.0 release</td>
 </tr>
 <tr>
@@ -2415,63 +1551,276 @@ href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/19">#19</a></td>
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/20">#20</a></td>
 <td>2026-11-03</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Code review and cleanup ahead of cran</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/22">#22</a></td>
-<td>2026-11-12</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>Don't keep model object in simulation output</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgsim.ds/pull/24">#24</a></td>
 <td>2026-11-17</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 0.2.1</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupyspec-13"><a
-href="https://github.com/metrumresearchgroup/yspec">metrumresearchgroup/yspec</a>
-(13)</h3>
+<h3 id="metrumresearchgroupprojcolor-16"><a
+href="https://github.com/metrumresearchgroup/projcolor">metrumresearchgroup/projcolor</a>
+(16)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/yspec/pull/175">#175</a></td>
-<td>2026-04-07</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Expose namespace argument when rendering define.pdf</td>
+href="https://github.com/metrumresearchgroup/projcolor/pull/19">#19</a></td>
+<td>2026-01-29</td>
+<td>michaelmcd18</td>
+<td>Update palette selection page</td>
 </tr>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/yspec/pull/176">#176</a></td>
-<td>2026-04-16</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Label ggplot from spec or other source</td>
+href="https://github.com/metrumresearchgroup/projcolor/pull/20">#20</a></td>
+<td>2026-01-30</td>
+<td>michaelmcd18</td>
+<td>0.2.0 release</td>
 </tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/23">#23</a></td>
+<td>2026-03-12</td>
+<td>michaelmcd18</td>
+<td>Add argument to variable_colors() for ggusrvplot objects</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/25">#25</a></td>
+<td>2026-03-12</td>
+<td>michaelmcd18</td>
+<td>Improve clarity with selected colors</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/26">#26</a></td>
+<td>2026-03-13</td>
+<td>michaelmcd18</td>
+<td>Release 0.2.1</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/27">#27</a></td>
+<td>2026-04-03</td>
+<td>andersone1</td>
+<td>Make spec combination order-insensitive for shared decodes</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/28">#28</a></td>
+<td>2026-04-15</td>
+<td>andersone1</td>
+<td>version</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/29">#29</a></td>
+<td>2026-04-21</td>
+<td>andersone1</td>
+<td>Add reference-variable guidance to the Variable Editor</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/34">#34</a></td>
+<td>2026-08-17</td>
+<td>andersone1</td>
+<td>Preserve color mappings when saving subset specs</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/35">#35</a></td>
+<td>2026-08-17</td>
+<td>andersone1</td>
+<td>Add project scales for survival plots and risk tables</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/36">#36</a></td>
+<td>2026-08-18</td>
+<td>andersone1</td>
+<td>Prepare release 0.2.4</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/37">#37</a></td>
+<td>2026-08-18</td>
+<td>andersone1</td>
+<td>Stabilize color app palette test</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/41">#41</a></td>
+<td>2026-09-22</td>
+<td>michaelmcd18</td>
+<td>Update rules for loading color map</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/42">#42</a></td>
+<td>2026-09-23</td>
+<td>michaelmcd18</td>
+<td>Allow make_factor TRUE variables to get assigned colors</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/44">#44</a></td>
+<td>2026-09-28</td>
+<td>michaelmcd18</td>
+<td>Increase package test coverage</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/projcolor/pull/48">#48</a></td>
+<td>2026-10-08</td>
+<td>michaelmcd18</td>
+<td>Add spec changes tab</td>
+</tr>
+</tbody>
+</table>
+<h3 id="metrumresearchgroupmrgda-14"><a
+href="https://github.com/metrumresearchgroup/mrgda">metrumresearchgroup/mrgda</a>
+(14)</h3>
+<table>
+<thead>
+<tr>
+<th>PR</th>
+<th>Opened</th>
+<th>Author</th>
+<th>Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/249">#249</a></td>
+<td>2026-01-03</td>
+<td>andersone1</td>
+<td>refactor: remove auto-detection of file types in read_src_dir()</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/251">#251</a></td>
+<td>2026-01-22</td>
+<td>michaelmcd18</td>
+<td>Update query src list</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/254">#254</a></td>
+<td>2026-02-11</td>
+<td>andersone1</td>
+<td>remove a lot of the meta data from write derived</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/255">#255</a></td>
+<td>2026-02-13</td>
+<td>andersone1</td>
+<td>smart regeneration of xpt/define docs and human-readable diff
+summaries</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/256">#256</a></td>
+<td>2026-02-25</td>
+<td>andersone1</td>
+<td>rename explain to annotate_da</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/258">#258</a></td>
+<td>2026-03-26</td>
+<td>andersone1</td>
+<td>read src dir checks</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/259">#259</a></td>
+<td>2026-04-02</td>
+<td>andersone1</td>
+<td>release/0.14.0</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/262">#262</a></td>
+<td>2026-04-24</td>
+<td>andersone1</td>
+<td>example project</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/264">#264</a></td>
+<td>2026-05-18</td>
+<td>andersone1</td>
+<td>dummy protocol for dummy sdtm data</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/265">#265</a></td>
+<td>2026-05-18</td>
+<td>andersone1</td>
+<td>Remove clinical trial protocol Rmd</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/266">#266</a></td>
+<td>2026-05-18</td>
+<td>andersone1</td>
+<td>more dummy domains</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/267">#267</a></td>
+<td>2026-05-19</td>
+<td>michaelmcd18</td>
+<td>Add derived_to_here function</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/268">#268</a></td>
+<td>2026-05-19</td>
+<td>andersone1</td>
+<td>create error data</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/mrgda/pull/272">#272</a></td>
+<td>2026-07-22</td>
+<td>andersone1</td>
+<td>Add derived data structure assertions</td>
+</tr>
+</tbody>
+</table>
+<h3 id="metrumresearchgroupyspec-10"><a
+href="https://github.com/metrumresearchgroup/yspec">metrumresearchgroup/yspec</a>
+(10)</h3>
+<table>
+<thead>
+<tr>
+<th>PR</th>
+<th>Opened</th>
+<th>Author</th>
+<th>Title</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/yspec/pull/177">#177</a></td>
 <td>2026-04-29</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>ys_factors and ys_add_factors retain attributes on data columns</td>
 </tr>
 <tr>
@@ -2479,7 +1828,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/177">#177</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/179">#179</a></td>
 <td>2026-04-30</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Copy namespace information on join or extend</td>
 </tr>
 <tr>
@@ -2487,7 +1835,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/179">#179</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/180">#180</a></td>
 <td>2026-05-01</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Add ys_document_namespace</td>
 </tr>
 <tr>
@@ -2495,7 +1842,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/180">#180</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/181">#181</a></td>
 <td>2026-05-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Correctly specify file extension in section header</td>
 </tr>
 <tr>
@@ -2503,7 +1849,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/181">#181</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/182">#182</a></td>
 <td>2026-05-16</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 0.8.0</td>
 </tr>
 <tr>
@@ -2511,7 +1856,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/182">#182</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/183">#183</a></td>
 <td>2026-08-27</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Working doc section header</td>
 </tr>
 <tr>
@@ -2519,7 +1863,6 @@ href="https://github.com/metrumresearchgroup/yspec/pull/183">#183</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/184">#184</a></td>
 <td>2026-09-03</td>
 <td>timwaterhouse</td>
-<td>Merged</td>
 <td>fix !decode:value in reference.Rmd</td>
 </tr>
 <tr>
@@ -2527,23 +1870,13 @@ href="https://github.com/metrumresearchgroup/yspec/pull/184">#184</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/185">#185</a></td>
 <td>2026-09-09</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.8.1</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/yspec/pull/186">#186</a></td>
-<td>2026-09-28</td>
-<td>OmarAshkar</td>
-<td>Closed, not merged</td>
-<td>A helper to draft yspec file from dataframe</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/yspec/pull/189">#189</a></td>
 <td>2026-11-18</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Reproducible define</td>
 </tr>
 <tr>
@@ -2551,55 +1884,35 @@ href="https://github.com/metrumresearchgroup/yspec/pull/189">#189</a></td>
 href="https://github.com/metrumresearchgroup/yspec/pull/190">#190</a></td>
 <td>2026-12-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.9.0</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgrouppmplots-12"><a
+<h3 id="metrumresearchgrouppmplots-9"><a
 href="https://github.com/metrumresearchgroup/pmplots">metrumresearchgroup/pmplots</a>
-(12)</h3>
+(9)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/pmplots/pull/121">#121</a></td>
-<td>2026-04-09</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Code some axis names into pm_opts</td>
-</tr>
-<tr>
-<td><a
 href="https://github.com/metrumresearchgroup/pmplots/pull/122">#122</a></td>
 <td>2026-04-19</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Label x- and y- axis with yspec or other source</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmplots/pull/123">#123</a></td>
-<td>2026-04-23</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Custom idv column</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmplots/pull/124">#124</a></td>
 <td>2026-04-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Set aliases to canonical names</td>
 </tr>
 <tr>
@@ -2607,7 +1920,6 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/124">#124</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/125">#125</a></td>
 <td>2026-04-30</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>boxwork: support extending plot with aes fill</td>
 </tr>
 <tr>
@@ -2615,7 +1927,6 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/125">#125</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/126">#126</a></td>
 <td>2026-04-30</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>displays: expose boxwork's points argument</td>
 </tr>
 <tr>
@@ -2623,24 +1934,13 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/126">#126</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/127">#127</a></td>
 <td>2026-05-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>pm_axis_functions docs: add closing paren</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmplots/pull/128">#128</a></td>
-<td>2026-05-04</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>Adds _flat variant to display functions that can return multi-level
-lists</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/pmplots/pull/129">#129</a></td>
 <td>2026-05-20</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 0.6.0</td>
 </tr>
 <tr>
@@ -2648,7 +1948,6 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/129">#129</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/130">#130</a></td>
 <td>2026-05-20</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ci: specify MPN as repo for site workflow</td>
 </tr>
 <tr>
@@ -2656,7 +1955,6 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/130">#130</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/131">#131</a></td>
 <td>2026-05-28</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>boxwork: call pm_col_id not pm_col_tad to get ID column</td>
 </tr>
 <tr>
@@ -2664,21 +1962,19 @@ href="https://github.com/metrumresearchgroup/pmplots/pull/131">#131</a></td>
 href="https://github.com/metrumresearchgroup/pmplots/pull/132">#132</a></td>
 <td>2026-06-01</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release 0.6.1</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgrouptera-11"><a
+<h3 id="metrumresearchgrouptera-9"><a
 href="https://github.com/metrumresearchgroup/tera">metrumresearchgroup/tera</a>
-(11)</h3>
+(9)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -2688,7 +1984,6 @@ href="https://github.com/metrumresearchgroup/tera">metrumresearchgroup/tera</a>
 href="https://github.com/metrumresearchgroup/tera/pull/81">#81</a></td>
 <td>2026-01-07</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>release 0.2.0</td>
 </tr>
 <tr>
@@ -2696,7 +1991,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/81">#81</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/82">#82</a></td>
 <td>2026-01-15</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>Feature/ppc credible level</td>
 </tr>
 <tr>
@@ -2704,7 +1998,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/82">#82</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/83">#83</a></td>
 <td>2026-01-16</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>Use mgcv package for PPC gam smoothing</td>
 </tr>
 <tr>
@@ -2712,7 +2005,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/83">#83</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/84">#84</a></td>
 <td>2026-01-16</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>use shorter exposure axis labels</td>
 </tr>
 <tr>
@@ -2720,7 +2012,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/84">#84</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/85">#85</a></td>
 <td>2026-01-21</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>editorial review</td>
 </tr>
 <tr>
@@ -2728,7 +2019,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/85">#85</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/86">#86</a></td>
 <td>2026-01-21</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>ignore documentation files in repo language stats</td>
 </tr>
 <tr>
@@ -2736,7 +2026,6 @@ href="https://github.com/metrumresearchgroup/tera/pull/86">#86</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/87">#87</a></td>
 <td>2026-01-21</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>verbose install instructions</td>
 </tr>
 <tr>
@@ -2744,63 +2033,35 @@ href="https://github.com/metrumresearchgroup/tera/pull/87">#87</a></td>
 href="https://github.com/metrumresearchgroup/tera/pull/89">#89</a></td>
 <td>2026-01-26</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>add warning about global params for horseshoe prior</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/tera/pull/90">#90</a></td>
-<td>2026-07-07</td>
-<td>andersone1</td>
-<td>Draft</td>
-<td>Pool horseshoe priors across coefficient groups</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/tera/pull/91">#91</a></td>
 <td>2026-09-25</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Fix documentation typos</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/tera/pull/92">#92</a></td>
-<td>2026-09-29</td>
-<td>andersone1</td>
-<td>Open</td>
-<td>add checks for changes to model inputs</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupmrggsave-10"><a
+<h3 id="metrumresearchgroupmrggsave-7"><a
 href="https://github.com/metrumresearchgroup/mrggsave">metrumresearchgroup/mrggsave</a>
-(10)</h3>
+(7)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><a
-href="https://github.com/metrumresearchgroup/mrggsave/pull/57">#57</a></td>
-<td>2026-09-02</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Don't write producer or timestamp to pdf by default</td>
-</tr>
-<tr>
-<td><a
 href="https://github.com/metrumresearchgroup/mrggsave/pull/58">#58</a></td>
 <td>2026-09-03</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Bump minimum R version to 4.1 and update CI</td>
 </tr>
 <tr>
@@ -2808,23 +2069,13 @@ href="https://github.com/metrumresearchgroup/mrggsave/pull/58">#58</a></td>
 href="https://github.com/metrumresearchgroup/mrggsave/pull/59">#59</a></td>
 <td>2026-09-04</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Write reproducible pdf outputs</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrggsave/pull/63">#63</a></td>
-<td>2026-09-05</td>
-<td>kylebaron</td>
-<td>Closed, not merged</td>
-<td>Support Cairo::CairoPDF</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrggsave/pull/64">#64</a></td>
 <td>2026-09-05</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Support CairoPDF</td>
 </tr>
 <tr>
@@ -2832,7 +2083,6 @@ href="https://github.com/metrumresearchgroup/mrggsave/pull/64">#64</a></td>
 href="https://github.com/metrumresearchgroup/mrggsave/pull/65">#65</a></td>
 <td>2026-09-10</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/1.0.0</td>
 </tr>
 <tr>
@@ -2840,7 +2090,6 @@ href="https://github.com/metrumresearchgroup/mrggsave/pull/65">#65</a></td>
 href="https://github.com/metrumresearchgroup/mrggsave/pull/66">#66</a></td>
 <td>2026-09-10</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>remove mrggpage function</td>
 </tr>
 <tr>
@@ -2848,7 +2097,6 @@ href="https://github.com/metrumresearchgroup/mrggsave/pull/66">#66</a></td>
 href="https://github.com/metrumresearchgroup/mrggsave/pull/67">#67</a></td>
 <td>2026-09-10</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>remove drawing-related functionality</td>
 </tr>
 <tr>
@@ -2856,29 +2104,19 @@ href="https://github.com/metrumresearchgroup/mrggsave/pull/67">#67</a></td>
 href="https://github.com/metrumresearchgroup/mrggsave/pull/68">#68</a></td>
 <td>2026-09-11</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Drops environment tracking device state</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrggsave/pull/69">#69</a></td>
-<td>2026-12-02</td>
-<td>kylebaron</td>
-<td>Open</td>
-<td>ypad defaults to 1 for ggplot via option</td>
 </tr>
 </tbody>
 </table>
-<h3 id="metrumresearchgroupmrgmisc-8"><a
+<h3 id="metrumresearchgroupmrgmisc-7"><a
 href="https://github.com/metrumresearchgroup/mrgmisc">metrumresearchgroup/mrgmisc</a>
-(8)</h3>
+(7)</h3>
 <table>
 <thead>
 <tr>
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -2888,7 +2126,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc">metrumresearchgroup/mrgmis
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/63">#63</a></td>
 <td>2026-01-14</td>
 <td>toddyoder-mrg</td>
-<td>Merged</td>
 <td>add show_labels function</td>
 </tr>
 <tr>
@@ -2896,7 +2133,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc/pull/63">#63</a></td>
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/68">#68</a></td>
 <td>2026-06-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Miscellaneous housekeeping and minimum R version bump</td>
 </tr>
 <tr>
@@ -2904,7 +2140,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc/pull/68">#68</a></td>
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/69">#69</a></td>
 <td>2026-06-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ids_per_plot: support IDs with attributes</td>
 </tr>
 <tr>
@@ -2912,7 +2147,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc/pull/69">#69</a></td>
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/70">#70</a></td>
 <td>2026-08-14</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Add glued here function</td>
 </tr>
 <tr>
@@ -2920,23 +2154,13 @@ href="https://github.com/metrumresearchgroup/mrgmisc/pull/70">#70</a></td>
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/71">#71</a></td>
 <td>2026-08-21</td>
 <td>andersone1</td>
-<td>Merged</td>
 <td>Release 0.4.0</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/mrgmisc/pull/73">#73</a></td>
-<td>2026-09-14</td>
-<td>callistosp</td>
-<td>Open</td>
-<td>Add alpha/beta half-life outputs to half_life()</td>
 </tr>
 <tr>
 <td><a
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/74">#74</a></td>
 <td>2026-09-17</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>path: don't disable this.path's srcfile method</td>
 </tr>
 <tr>
@@ -2944,7 +2168,6 @@ href="https://github.com/metrumresearchgroup/mrgmisc/pull/74">#74</a></td>
 href="https://github.com/metrumresearchgroup/mrgmisc/pull/75">#75</a></td>
 <td>2026-10-19</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 0.4.1 release</td>
 </tr>
 </tbody>
@@ -2958,7 +2181,6 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard">metrumresearchgroup/
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -2968,7 +2190,6 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard">metrumresearchgroup/
 href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/86">#86</a></td>
 <td>2026-01-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Resolve test failure under covr 3.6.5</td>
 </tr>
 <tr>
@@ -2976,7 +2197,6 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/86">#86</a></td>
 href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/87">#87</a></td>
 <td>2026-01-14</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>test-render-scorecard.R: add assertion to prevent subtest skip</td>
 </tr>
 <tr>
@@ -2984,7 +2204,6 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/87">#87</a></td>
 href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/88">#88</a></td>
 <td>2026-01-16</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 0.5.4 release</td>
 </tr>
 <tr>
@@ -2992,7 +2211,6 @@ href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/88">#88</a></td>
 href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/89">#89</a></td>
 <td>2026-09-29</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Fix compatibility with latest rmarkdown and bump min R
 requirement</td>
 </tr>
@@ -3001,7 +2219,6 @@ requirement</td>
 href="https://github.com/metrumresearchgroup/mpn.scorecard/pull/90">#90</a></td>
 <td>2026-10-15</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 0.5.5 release</td>
 </tr>
 </tbody>
@@ -3015,7 +2232,6 @@ href="https://github.com/metrumresearchgroup/paquet">metrumresearchgroup/paquet<
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -3025,7 +2241,6 @@ href="https://github.com/metrumresearchgroup/paquet">metrumresearchgroup/paquet<
 href="https://github.com/metrumresearchgroup/paquet/pull/14">#14</a></td>
 <td>2026-01-05</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ci: use date-pinned repo for R 4.0.5 job</td>
 </tr>
 <tr>
@@ -3033,7 +2248,6 @@ href="https://github.com/metrumresearchgroup/paquet/pull/14">#14</a></td>
 href="https://github.com/metrumresearchgroup/paquet/pull/15">#15</a></td>
 <td>2026-04-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Optionally set a seed with each item in the stream</td>
 </tr>
 <tr>
@@ -3041,7 +2255,6 @@ href="https://github.com/metrumresearchgroup/paquet/pull/15">#15</a></td>
 href="https://github.com/metrumresearchgroup/paquet/pull/16">#16</a></td>
 <td>2026-04-24</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Deprecate qs format; implement qdata as replacement using qs2</td>
 </tr>
 <tr>
@@ -3049,7 +2262,6 @@ href="https://github.com/metrumresearchgroup/paquet/pull/16">#16</a></td>
 href="https://github.com/metrumresearchgroup/paquet/pull/18">#18</a></td>
 <td>2026-04-28</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Add $ extraction from file stream list</td>
 </tr>
 <tr>
@@ -3057,65 +2269,7 @@ href="https://github.com/metrumresearchgroup/paquet/pull/18">#18</a></td>
 href="https://github.com/metrumresearchgroup/paquet/pull/19">#19</a></td>
 <td>2026-04-29</td>
 <td>kylebaron</td>
-<td>Merged</td>
 <td>Release/0.2.0</td>
-</tr>
-</tbody>
-</table>
-<h3 id="metrumresearchgrouppmparams-5"><a
-href="https://github.com/metrumresearchgroup/pmparams">metrumresearchgroup/pmparams</a>
-(5)</h3>
-<table>
-<thead>
-<tr>
-<th>PR</th>
-<th>Opened</th>
-<th>Author</th>
-<th>Status</th>
-<th>Title</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmparams/pull/119">#119</a></td>
-<td>2026-04-02</td>
-<td>kylebaron</td>
-<td>Merged</td>
-<td>Render logit-transformed estimates with abbreviated expit() notation
-by default</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmparams/pull/121">#121</a></td>
-<td>2026-04-13</td>
-<td>andersone1</td>
-<td>Merged</td>
-<td>github actions cleanup</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmparams/pull/122">#122</a></td>
-<td>2026-05-22</td>
-<td>kyleam</td>
-<td>Merged</td>
-<td>test-format_param_table.R: update expected sig output</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmparams/pull/123">#123</a></td>
-<td>2026-05-27</td>
-<td>barrettk</td>
-<td>Merged</td>
-<td>Release 0.3.3</td>
-</tr>
-<tr>
-<td><a
-href="https://github.com/metrumresearchgroup/pmparams/pull/126">#126</a></td>
-<td>2026-08-24</td>
-<td>VedantMadane</td>
-<td>Open</td>
-<td>fix: typo in documentation for format_param_table</td>
 </tr>
 </tbody>
 </table>
@@ -3128,7 +2282,6 @@ href="https://github.com/metrumresearchgroup/bbr.bayes">metrumresearchgroup/bbr.
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -3138,7 +2291,6 @@ href="https://github.com/metrumresearchgroup/bbr.bayes">metrumresearchgroup/bbr.
 href="https://github.com/metrumresearchgroup/bbr.bayes/pull/171">#171</a></td>
 <td>2026-03-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>ci: pull in bbr's readr compatibilty fix</td>
 </tr>
 <tr>
@@ -3146,7 +2298,6 @@ href="https://github.com/metrumresearchgroup/bbr.bayes/pull/171">#171</a></td>
 href="https://github.com/metrumresearchgroup/bbr.bayes/pull/172">#172</a></td>
 <td>2026-03-04</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>update for bbr 1.15.0's copy_model_from</td>
 </tr>
 <tr>
@@ -3154,7 +2305,6 @@ href="https://github.com/metrumresearchgroup/bbr.bayes/pull/172">#172</a></td>
 href="https://github.com/metrumresearchgroup/bbr.bayes/pull/173">#173</a></td>
 <td>2026-03-12</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 0.4.0 release</td>
 </tr>
 <tr>
@@ -3162,8 +2312,51 @@ href="https://github.com/metrumresearchgroup/bbr.bayes/pull/173">#173</a></td>
 href="https://github.com/metrumresearchgroup/bbr.bayes/pull/174">#174</a></td>
 <td>2026-03-30</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>MPN-related upkeep</td>
+</tr>
+</tbody>
+</table>
+<h3 id="metrumresearchgrouppmparams-4"><a
+href="https://github.com/metrumresearchgroup/pmparams">metrumresearchgroup/pmparams</a>
+(4)</h3>
+<table>
+<thead>
+<tr>
+<th>PR</th>
+<th>Opened</th>
+<th>Author</th>
+<th>Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/pmparams/pull/119">#119</a></td>
+<td>2026-04-02</td>
+<td>kylebaron</td>
+<td>Render logit-transformed estimates with abbreviated expit() notation
+by default</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/pmparams/pull/121">#121</a></td>
+<td>2026-04-13</td>
+<td>andersone1</td>
+<td>github actions cleanup</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/pmparams/pull/122">#122</a></td>
+<td>2026-05-22</td>
+<td>kyleam</td>
+<td>test-format_param_table.R: update expected sig output</td>
+</tr>
+<tr>
+<td><a
+href="https://github.com/metrumresearchgroup/pmparams/pull/123">#123</a></td>
+<td>2026-05-27</td>
+<td>barrettk</td>
+<td>Release 0.3.3</td>
 </tr>
 </tbody>
 </table>
@@ -3176,7 +2369,6 @@ href="https://github.com/metrumresearchgroup/nmrec">metrumresearchgroup/nmrec</a
 <th>PR</th>
 <th>Opened</th>
 <th>Author</th>
-<th>Status</th>
 <th>Title</th>
 </tr>
 </thead>
@@ -3186,7 +2378,6 @@ href="https://github.com/metrumresearchgroup/nmrec">metrumresearchgroup/nmrec</a
 href="https://github.com/metrumresearchgroup/nmrec/pull/52">#52</a></td>
 <td>2026-04-30</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>estimation: fix noslow/slow parsing</td>
 </tr>
 <tr>
@@ -3194,7 +2385,6 @@ href="https://github.com/metrumresearchgroup/nmrec/pull/52">#52</a></td>
 href="https://github.com/metrumresearchgroup/nmrec/pull/53">#53</a></td>
 <td>2026-05-19</td>
 <td>kyleam</td>
-<td>Merged</td>
 <td>Prepare 0.5.2 release</td>
 </tr>
 </tbody>
